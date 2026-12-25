@@ -46,7 +46,7 @@
     background:var(--ink);
     transition:opacity .25s ease;
   }
-  body.cursor-on,body.cursor-on a,body.cursor-on button{cursor:none}
+  html:has(body.cursor-on),body.cursor-on,body.cursor-on *{cursor:none !important}
   body.cursor-on .cursor-ring,body.cursor-on .cursor-dot{opacity:1}
   body.cursor-hover .cursor-ring{
     background:rgba(35,35,39,.08);
